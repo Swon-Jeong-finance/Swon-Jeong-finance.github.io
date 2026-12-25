@@ -9,8 +9,6 @@
   3. Settings → Pages → Deploy from a branch → main / (root)
   → 주소: https://swon-jeong-finance.github.io
 
-  남은 [ ] 는 세 곳: Google Scholar 주소, LinkedIn 주소,
-  그리고 논문별 DOI 링크(href="#" 인 곳)이다.
   ────────────────────────────────────────────────────────────
 -->
 <html lang="en">
@@ -96,9 +94,10 @@
   .tag.rev{color:var(--amber);background:#f6efdd}
   .tag.wip{color:var(--muted);background:#edeff3}
   .tag.sub{color:#4a5568;background:#e6ebf2}
-  .p-title{font-family:var(--serif);font-weight:500;font-size:19px;line-height:1.35;margin:0 0 6px}
+  .p-title{overflow-wrap:anywhere;font-family:var(--serif);font-weight:500;font-size:19px;line-height:1.35;margin:0 0 6px}
   .p-venue{font-size:14.5px;color:var(--muted);margin:0 0 12px}
   .p-venue i{color:var(--ink)}
+  .paper > p:last-child{margin-bottom:0}
   .p-links{display:flex;flex-wrap:wrap;gap:8px}
   .mini{font-family:var(--mono);font-size:12px;color:var(--muted);
     padding:4px 11px;border:1px solid var(--rule);border-radius:8px;
@@ -169,6 +168,7 @@
       <a href="#education">Education</a>
       <a href="#awards">Awards</a>
       <a href="#publications">Publications</a>
+      <a href="#submitted">Submitted</a>
       <a href="#working">Working&nbsp;Papers</a>
       <a href="#code">Code</a>
       <a href="#projects">Projects</a>
@@ -249,6 +249,42 @@
       <h2>Publications</h2>
 
       <article class="paper">
+        <div class="paper-top"><span class="yr">2027</span><span class="tag pub">Accepted · Poster</span></div>
+        <p class="p-title">Differentiating Through Delay: Stochastic Control Without Full History Hessians</p>
+        <p class="p-venue">with Jeonggyu Huh and Jihun Kim · <i>International Conference on Learning Representations (ICLR 2027)</i></p>
+        <div class="p-links">
+          <a class="mini" href="https://openreview.net/forum?id=uYjkZKvy5m">OpenReview</a>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-top"><span class="yr">2027</span><span class="tag pub">Published online · Dec 2026</span></div>
+        <p class="p-title">Neural Policy Iteration for Non-Homothetic Portfolio Optimization: Residual Accuracy and Policy Performance</p>
+        <p class="p-venue">with Jeonggyu Huh and Yeoneung Kim* · <i>Communications in Nonlinear Science and Numerical Simulation</i>, 166, 111114</p>
+        <div class="p-links">
+          <a class="mini" href="https://doi.org/10.1016/j.cnsns.2026.111114">DOI</a>
+          <a class="mini" href="https://www.sciencedirect.com/science/article/abs/pii/S1007570426014668">ScienceDirect</a>
+          <a class="mini" href="https://github.com/yeoneung/neural_pi_portfolio">Code</a>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-top"><span class="yr">2026</span><span class="tag pub">Accepted</span></div>
+        <p class="p-title">Forecast-Origin Dependence in Cross-Market Volatility Forecasting: Feasible Information and Sequential Update Value</p>
+        <p class="p-venue">with Jeonggyu Huh and Jaegi Jeon* · <i>AIMS Mathematics</i></p>
+        <div class="p-links">
+          <a class="mini" href="https://github.com/Swon-Jeong-finance/crossmarket_volatility">Code</a>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-top"><span class="yr">2026</span><span class="tag pub">Published</span></div>
+        <p class="p-title">Learning Distributions for Continuous-Time Financial Models</p>
+        <p class="p-venue">with Jeonggyu Huh* · <i>Computational Economics</i>, 67(6), 4953–4987</p>
+        <div class="p-links"><a class="mini" href="https://doi.org/10.1007/s10614-025-11044-6">DOI</a></div>
+      </article>
+
+      <article class="paper">
         <div class="paper-top"><span class="yr">2026</span><span class="tag pub">Published</span></div>
         <p class="p-title">Equity Premium Forecasting with Reliability-Screened Forward-Looking Signals</p>
         <p class="p-venue">with Jeonggyu Huh* and Jaegi Jeon · <i>PLOS One</i>, 21(5), e0341578</p>
@@ -274,44 +310,37 @@
 
       <article class="paper">
         <div class="paper-top"><span class="yr">2025</span><span class="tag pub">Published</span></div>
-        <p class="p-title">LSTM-based Dynamic Correlation Forecasting with Economic Conditions</p>
-        <p class="p-venue">with Seungwoo Ha and Jeonggyu Huh* · <i>Finance Research Letters</i>, 108425</p>
-        <div class="p-links"><a class="mini" href="https://www.sciencedirect.com/science/article/pii/S1544612325016794">DOI</a></div>
-      </article>
-
-      <article class="paper">
-        <div class="paper-top"><span class="yr">2025</span><span class="tag pub">Published</span></div>
-        <p class="p-title">Pontryagin-Guided Direct Policy Optimization for Continuous-time Portfolio Problem</p>
-        <p class="p-venue">with Jeonggyu Huh* and Jaegi Jeon* · <i>Journal of Industrial and Management Optimization</i></p>
-        <div class="p-links"><a class="mini" href="https://doi.org/10.3934/jimo.2025110">DOI</a></div>
-      </article>
-
-      <article class="paper">
-        <div class="paper-top"><span class="yr">2025</span><span class="tag pub">Published</span></div>
-        <p class="p-title">Learning Distributions for Continuous-Time Financial Models</p>
-        <p class="p-venue">with Jeonggyu Huh* · <i>Computational Economics</i>, 1–35</p>
-        <div class="p-links"><a class="mini" href="https://doi.org/10.1007/s10614-025-11044-6">DOI</a></div>
-      </article>
-
-      <article class="paper">
-        <div class="paper-top"><span class="yr">2025</span><span class="tag pub">Published</span></div>
         <p class="p-title">Dual-Uncertainty Modeling in Financial Time-Series via VMD-LSTM with Concrete Dropout and VMD-WGAN</p>
         <p class="p-venue">with Jeonggyu Huh*, Dajin Kim, and Minseok Jung · <i>Networks and Heterogeneous Media</i>, 20(5), 1411–1436</p>
         <div class="p-links"><a class="mini" href="https://doi.org/10.3934/nhm.2025061">DOI</a></div>
       </article>
 
       <article class="paper">
+        <div class="paper-top"><span class="yr">2025</span><span class="tag pub">Published</span></div>
+        <p class="p-title">LSTM-based Dynamic Correlation Forecasting with Economic Conditions</p>
+        <p class="p-venue">with Seungwoo Ha and Jeonggyu Huh* · <i>Finance Research Letters</i>, 86, Part B, 108425</p>
+        <div class="p-links"><a class="mini" href="https://doi.org/10.1016/j.frl.2025.108425">DOI</a></div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-top"><span class="yr">2025</span><span class="tag pub">Published</span></div>
+        <p class="p-title">Pontryagin-Guided Direct Policy Optimization for Continuous-Time Portfolio Problem</p>
+        <p class="p-venue">with Jeonggyu Huh* and Jaegi Jeon* · <i>Journal of Industrial and Management Optimization</i>, 21(9), 5687–5715</p>
+        <div class="p-links"><a class="mini" href="https://doi.org/10.3934/jimo.2025110">DOI</a></div>
+      </article>
+
+      <article class="paper">
         <div class="paper-top"><span class="yr">2024</span><span class="tag pub">Published</span></div>
         <p class="p-title">Accelerating SDE Simulation through Learning of Stochastic Dynamics</p>
-        <p class="p-venue">with Ji-Hun Kim, Jitae Jung, and Jeonggyu Huh* · <i>Journal of the Korean Society for Industrial and Applied Mathematics</i></p>
-        <div class="p-links"><a class="mini" href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003160878">DOI</a></div>
+        <p class="p-venue">with Ji-Hun Kim, Jitae Jung, and Jeonggyu Huh* · <i>Journal of the Korean Society for Industrial and Applied Mathematics</i>, 28(4), 256–270</p>
+        <div class="p-links"><a class="mini" href="https://doi.org/10.12941/jksiam.2024.28.256">DOI</a></div>
       </article>
 
       <article class="paper">
         <div class="paper-top"><span class="yr">2022</span><span class="tag pub">Published</span></div>
         <p class="p-title">Asset Allocation Strategy and Convergence with Epstein–Zin Utility Function</p>
         <p class="p-venue">with Seryoong Ahn, Sang Jin Ahn, and Hyeng Keun Koo* · <i>Korean Management Science Review</i>, 39(3), 1–14</p>
-        <div class="p-links"><a class="mini" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11144618">DOI</a></div>
+        <div class="p-links"><a class="mini" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11144618">DBpia</a></div>
       </article>
 
       <article class="paper">
@@ -322,8 +351,8 @@
       </article>
     </section>
 
-        <section id="working">
-      <h2>Submitted &amp; Working Papers</h2>
+    <section id="submitted">
+      <h2>Submitted Papers</h2>
 
       <article class="paper">
         <div class="paper-top"><span class="yr">2026</span><span class="tag rev">Under revision</span></div>
@@ -336,12 +365,6 @@
 
       <article class="paper">
         <div class="paper-top"><span class="yr">2026</span><span class="tag sub">Submitted</span></div>
-        <p class="p-title">Neural Policy Iteration for Dynamic Portfolio Choice with Control-Dependent Diffusion</p>
-        <p class="p-venue">with Jeonggyu Huh and Yeoneung Kim</p>
-      </article>
-
-      <article class="paper">
-        <div class="paper-top"><span class="yr">2026</span><span class="tag sub">Submitted</span></div>
         <p class="p-title">Self-Consistent Adjoint Policy Iteration for Constrained Dynamic Portfolio Choice</p>
         <p class="p-venue">with Jeonggyu Huh and Yeoneung Kim</p>
         <div class="p-links">
@@ -349,19 +372,10 @@
         </div>
       </article>
 
-      <!-- <article class="paper">
-        <div class="paper-top"><span class="yr">2026</span><span class="tag sub">Submitted</span></div>
-        <p class="p-title">Scalable Dynamic Portfolio Allocation via Physics-Informed Neural Networks</p>
-        <p class="p-venue">with Yeoneung Kim and Jeonggyu Huh</p>
-      </article> -->
-
       <article class="paper">
         <div class="paper-top"><span class="yr">2026</span><span class="tag sub">Submitted</span></div>
-        <p class="p-title">Differentiating Through Delay: Stochastic Control Without Full History Hessians</p>
-        <p class="p-venue">with Jeonggyu Huh and Jihun Kim</p>
-        <div class="p-links">
-          <a class="mini" href="https://github.com/Swon-Jeong-finance/PGDPO_with_delay">Code</a>
-        </div>
+        <p class="p-title">Computable Welfare Bounds for Constrained Dynamic Portfolio Choice</p>
+        <p class="p-venue">with Yeoneung Kim and Jeonggyu Huh</p>
       </article>
 
       <article class="paper">
@@ -369,33 +383,18 @@
         <p class="p-title">A Computational Framework for Decision-Aligned Conditional Betas in Cost-Aware Portfolio Optimization</p>
         <p class="p-venue">with Dongwan Shin, Hojin Ko, and Jeonggyu Huh</p>
       </article>
+    </section>
+
+    <section id="working">
+      <h2>Working Papers</h2>
 
       <article class="paper">
-        <div class="paper-top"><span class="yr">2026</span><span class="tag sub">Submitted</span></div>
-        <p class="p-title">Forecast-Origin Dependence in Cross-Market Volatility Forecasting: Feasible Information and Sequential Update Value</p>
-        <p class="p-venue">with Jeonggyu Huh and Jaegi Jeon</p>
+        <div class="paper-top"><span class="tag wip">Working paper</span></div>
+        <p class="p-title">How Many Factors Are Enough? Joint Preservation of Variance, Investment Opportunities, and Predictability</p>
       </article>
 
-      <!-- <article class="paper">
-        <div class="paper-top"><span class="yr"></span><span class="tag wip">Working paper</span></div>
-        <p class="p-title">Pontryagin-Guided Policy Iteration for Discrete-Time Infinite-Horizon Portfolio Choice</p>
-        <p class="p-venue">with Jeonggyu Huh</p>
-      </article> -->
-
       <article class="paper">
-        <div class="paper-top"><span class="yr"></span><span class="tag wip">Working paper</span></div>
-        <p class="p-title">Structure-Preserving Policy Iteration for Dynamic Portfolio Choice: Whole-Space Convergence, Localization, and Neural Certification</p>
-        <p class="p-venue">with Jeonggyu Huh and Yeoneung Kim</p>
-      </article>
-
-      <!-- <article class="paper">
-        <div class="paper-top"><span class="yr"></span><span class="tag wip">Working paper</span></div>
-        <p class="p-title">Adversarial Time-Series Domain Adaptation for Early-Stage IPO Price Prediction</p>
-        <p class="p-venue">with Youngwoo Lee and Jeonggyu Huh</p>
-      </article> -->
-
-      <article class="paper">
-        <div class="paper-top"><span class="yr"></span><span class="tag wip">Working paper</span></div>
+        <div class="paper-top"><span class="tag wip">Working paper</span></div>
         <p class="p-title">Investment with Taxes</p>
         <p class="p-venue">with Hyeng Keun Koo, Jeonggyu Huh, and Byung Hwa Lim</p>
       </article>
@@ -405,27 +404,33 @@
       <h2>Code</h2>
 
       <article class="paper">
+        <div class="paper-top"><span class="yr">Python</span></div>
+        <p class="p-title"><a href="https://github.com/Swon-Jeong-finance/crossmarket_volatility">crossmarket_volatility</a></p>
+        <p class="p-venue">Replication code for comparing volatility forecasts at the local close with updates after other markets close.</p>
+      </article>
+
+      <article class="paper">
         <div class="paper-top"><span class="yr">Jupyter · PyTorch</span></div>
-        <p class="p-title"><a href="https://github.com/Swon-Jeong-finance/PGDPO_with_delay">PGDPO_with_delay</a></p>
-        <p class="p-venue" style="margin-bottom:0">Pontryagin-guided direct policy optimization for portfolio problems with delayed state dynamics.</p>
+        <p class="p-title">PGDPO_with_delay</p>
+        <p class="p-venue">Pontryagin-guided direct policy optimization for portfolio problems with delayed state dynamics. The code repository is private.</p>
       </article>
 
       <article class="paper">
         <div class="paper-top"><span class="yr">Python</span></div>
         <p class="p-title"><a href="https://github.com/Swon-Jeong-finance/pinn_pi_finite_horizon">pinn_pi_finite_horizon</a></p>
-        <p class="p-venue" style="margin-bottom:0">Physics-informed neural policy iteration for finite-horizon dynamic portfolio choice.</p>
+        <p class="p-venue">Physics-informed neural policy iteration for finite-horizon dynamic portfolio choice.</p>
       </article>
 
       <article class="paper">
         <div class="paper-top"><span class="yr">Python</span></div>
         <p class="p-title"><a href="https://github.com/Swon-Jeong-finance/pinn_pi_empirical">pinn_pi_empirical</a></p>
-        <p class="p-venue" style="margin-bottom:0">Empirical dynamic asset allocation with PINN-based policy iteration on industry-portfolio universes.</p>
+        <p class="p-venue">Empirical dynamic asset allocation with PINN-based policy iteration on industry-portfolio universes.</p>
       </article>
 
       <article class="paper">
         <div class="paper-top"><span class="yr">Python</span></div>
         <p class="p-title"><a href="https://github.com/Swon-Jeong-finance/ERP_forward_looking">ERP_forward_looking</a></p>
-        <p class="p-venue" style="margin-bottom:0">Replication code for “Equity Premium Forecasting with Reliability-Screened Forward-Looking Signals” (PLOS One, 2026).</p>
+        <p class="p-venue">Replication code for “Equity Premium Forecasting with Reliability-Screened Forward-Looking Signals” (PLOS One, 2026).</p>
       </article>
     </section>
 
@@ -463,7 +468,7 @@
 <footer>
   <div class="foot">
     <span>© 2026 Seungwon Jeong</span>
-    <span>Last updated 2026-08 · GitHub Pages</span>
+    <span>Last updated 2026-12 · GitHub Pages</span>
   </div>
 </footer>
 
